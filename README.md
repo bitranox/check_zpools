@@ -1559,7 +1559,6 @@ sudo journalctl -u check_zpools | grep -E '(read_errors=[1-9]|write_errors=[1-9]
 - [Code Architecture](CODE_ARCHITECTURE.md) - Architectural design and patterns
 - [Module Reference](docs/systemdesign/module_reference.md) - Comprehensive module and API documentation
 - [Test Refactoring Guide](docs/TEST_REFACTORING_GUIDE.md) - Clean architecture test patterns and examples
-- [Claude Code Guidelines](CLAUDE.md) - AI-assisted development guidelines (for contributors using Claude Code)
 
 ### License
 - [MIT License](LICENSE) - Open source license terms

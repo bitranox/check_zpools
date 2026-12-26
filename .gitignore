@@ -187,3 +187,6 @@ LLM-CONTEXT/
 # bitranox curated memory (local; CLAUDE.local.md @imports it)
 CLAUDE.local.md
 .data_arch_violations.json
+
+# Machine-local working notes, not part of the published repo
+/CLAUDE.md
